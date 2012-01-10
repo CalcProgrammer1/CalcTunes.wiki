@@ -1,5 +1,5 @@
 ## CalcTunes - A Full Featured Android Music Player
-![CalcTunes Interface](http://img443.imageshack.us/img443/4108/screenshot1325832401604.png)
+![CalcTunes Interface](http://img440.imageshack.us/img440/4881/screenshot1326227045140.png)
 
 ## What is CalcTunes?
 CalcTunes is a full-featured media player for Android that aims to bring a more featured "desktop" style media manager to the Android platform.  CalcTunes accomplishes this by using libraries, each library being a list of user-selected folders which are scanned for media files.  In addition, CalcTunes will eventually support folder browsing and playlists.
