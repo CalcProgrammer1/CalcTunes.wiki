@@ -22,9 +22,9 @@ If you have a small screen, you may hide the left-side bar with the Show/Hide Si
 For now, I haven't provided any .apk releases (mainly due to Eclipse signing development apk's with a temporary key), so you will have to build from source.  You will need Eclipse with the Android SDK.  Simply clone the repository into your workspace and build.  The native libraries should be provided pre-built, but if not you can follow the AndLess build documentation with the Android NDK to build them.
 
 ## What other projects does CalcTunes utilize?
-JAudioTagger ([http://www.jthink.net/jaudiotagger/](http://www.jthink.net/jaudiotagger/) - A Java audio file tag reading and writing library
+JAudioTagger ([http://www.jthink.net/jaudiotagger/](http://www.jthink.net/jaudiotagger/ ) - A Java audio file tag reading and writing library
 
-AndLess ([http://code.google.com/p/andless/](http://code.google.com/p/andless/) - An Android media player that includes its own lossless codecs and native library (liblossless).
+AndLess ([http://code.google.com/p/andless/](http://code.google.com/p/andless/ ) - An Android media player that includes its own lossless codecs and native library (liblossless).
 
 ## What license does CalcTunes use?
 GPL (not sure which version to use yet)
