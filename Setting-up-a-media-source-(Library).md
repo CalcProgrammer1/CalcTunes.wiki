@@ -1,3 +1,5 @@
+![CalcTunes Interface](http://i.imgur.com/MrHzJxZ.png)
+
 CalcTunes' core functionality is based around the ability to create customized media libraries consisting of only the locations you choose.  While the Filesystem source is always available, it does not provide all of the features that the Library mode supports.  Initially, you will not have any libraries available, so the first step in using CalcTunes is to create one.
 
 # Creating a Library
